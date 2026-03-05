@@ -45,3 +45,10 @@ transformers
 torch
 torchvision
 torchaudio
+
+
+## ui 
+streamlit
+
+##ollama
+langchain_ollama
